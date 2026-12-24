@@ -4,7 +4,7 @@ Six statistics and data problems for testing AI models, with checked answers, sc
 
 All the data is made up by `build_data.py`. It describes no real people or employers.
 
-**Status:** in progress. The problems, answers and rubrics are ready. The models still need to be tested and graded.
+**Status:** in progress. The problems, answers, rubrics and verifier are ready. No AI models have been tested yet.
 
 ## The problems
 
@@ -21,7 +21,17 @@ Each one has a mistake that is easy to make and gives a believable wrong answer.
 
 ## Results
 
-TODO: paste the table from `score.py`, then say what each model got wrong and why.
+**No real results yet.** The scores below are simulated, to show how results will be reported. They don't describe any real AI model.
+
+| Problem | Example Model A (simulated) | Example Model B (simulated) |
+|---|---|---|
+| 1. Hours worked | 2/10 | 9/10 |
+| 2. Reply times | 10/10 | 1/10 |
+| 3. New job advert | 9/10 | 8/10 |
+| 4. Remote or office | 8/10 | 10/10 |
+| 5. Staff leaving | 4/10 | 9/10 |
+| 6. Sample size | 9/10 | 4/10 |
+| Total | 42/60 | 41/60 |
 
 ## Run it
 
@@ -41,13 +51,13 @@ python3 score.py             # check the grades and print the scores
 - `solutions/`: the code and reference answers
 - `rubrics/`: how each answer is scored, out of 10
 - `verify.py`: passes or fails a final answer with no human judgement
-- `responses/`: the models' answers, unedited
-- `grades.csv`: every score, with a reason
+- `responses/`: where the models' unedited answers will go
+- `grades.csv`: where every score will go, with a reason
 
 ## How it was made
 
-The data, problems, reference answers, rubrics and verifier were drafted with Claude Code. TODO: say what you changed, and that you did the grading.
+The data, problems, reference answers, rubrics and verifier were drafted with Claude Code.
 
 ## Limits
 
-Six problems, one answer per model and one grader. This shows how these models handled these questions, not which model is better overall.
+Six problems, one answer per model and one grader. Results will show how the tested models handled these questions, not which model is better overall.
