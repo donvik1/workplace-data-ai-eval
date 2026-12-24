@@ -1,8 +1,8 @@
-# Can AI be trusted with public health data?
+# Can AI be trusted with decisions about people's work?
 
-Six statistics and data problems for testing AI models, with checked answers, scoring rubrics and an automatic verifier. In public health, a believable wrong number can do real harm: it can hide people who are still waiting, or blame a safe hospital.
+Six statistics and data problems for testing AI models, with checked answers, scoring rubrics and an automatic verifier. Employers use data to decide who gets hired, who can work from home and which managers get investigated. A believable wrong number can treat someone unfairly.
 
-All the data is made up by `build_data.py`. It describes no real patients, hospitals or vaccines, and nothing here is medical advice.
+All the data is made up by `build_data.py`. It describes no real people or employers.
 
 **Status:** in progress. The problems, answers and rubrics are ready. The models still need to be tested and graded.
 
@@ -12,11 +12,11 @@ Each one has a mistake that is easy to make and gives a believable wrong answer.
 
 | # | Question | What it tests |
 |---|---|---|
-| 1 | How many vaccine doses are usable? | Joining tables without counting a delivery twice |
-| 2 | How many urgent patients are seen within 7 days? | Handling patients who are still waiting |
-| 3 | Does a new screening letter work? | Reading a trial result that isn't conclusive |
-| 4 | Which hospital does better? | Comparing groups with different patients (Simpson's paradox) |
-| 5 | Is one hospital unsafe? | Testing many things at once |
+| 1 | How many hours did each department work? | Joining tables without counting an assignment twice |
+| 2 | How many applicants get a reply within 7 days? | Handling people who are still waiting |
+| 3 | Does a new job advert work? | Reading a trial result that isn't conclusive |
+| 4 | Do remote teams deliver? | Comparing teams with different work (Simpson's paradox) |
+| 5 | Is one office driving people away? | Testing many things at once |
 | 6 | How big should the next trial be? | Working out a sample size, checked by a verifier |
 
 ## Results
