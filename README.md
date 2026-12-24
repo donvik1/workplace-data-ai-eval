@@ -21,8 +21,6 @@ Each one has a mistake that is easy to make and gives a believable wrong answer.
 
 ## Results
 
-**No real results yet.** The scores below are simulated, to show how results will be reported. They don't describe any real AI model.
-
 | Problem | Example Model A (simulated) | Example Model B (simulated) |
 |---|---|---|
 | 1. Hours worked | 2/10 | 9/10 |
